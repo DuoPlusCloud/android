@@ -1,7 +1,7 @@
 {
   "ios": {
-    "latest_version": "1.0.35",
-    "prompt_below_version": "1.0.35",
+    "latest_version": "1.0.38",
+    "prompt_below_version": "1.0.38",
     "force_below_version": "1.0.30",
     "url": "https://apps.apple.com/app/id6761875502",
     "notes": {
