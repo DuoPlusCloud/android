@@ -6,92 +6,110 @@
     "url": "https://apps.apple.com/app/id6761875502",
     "notes": {
       "en": [
-        "1. Refreshed interface with refined visual polish and smoother interactions.",
-        "2. Added iPad split-screen support and fixed known issues for better stability."
+        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
+        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
+        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 全新界面升级，优化整体视觉与交互体验，操作更流畅顺手。",
-        "2. 新增 iPad 大屏适配，并修复部分已知问题，提升整体稳定性。"
+        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
+        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
+        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 全新介面升級，最佳化整體視覺與互動體驗，操作更流暢順手。",
-        "2. 新增 iPad 大螢幕適配，並修復部分已知問題，提升整體穩定性。"
+        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
+        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
+        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
       ],
       "ru": [
-        "1. Обновлённый интерфейс с улучшенной визуальной проработкой и более плавным взаимодействием.",
-        "2. Добавлена поддержка разделённого экрана на iPad и исправлены известные ошибки для повышения стабильности."
+        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
+        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
+        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
       ],
       "pt": [
-        "1. Interface renovada com visual mais refinado e interações mais fluidas.",
-        "2. Suporte a tela dividida no iPad e correção de problemas conhecidos para maior estabilidade."
+        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
+        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
+        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
       ],
       "vi": [
-        "1. Nâng cấp giao diện tinh tế hơn cùng trải nghiệm tương tác mượt mà và tự nhiên hơn.",
-        "2. Bổ sung hỗ trợ chia đôi màn hình cho iPad và sửa các lỗi đã biết để tăng độ ổn định."
+        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
+        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
+        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
       ]
     }
   },
   "android_play": {
-    "latest_version": "1.0.35",
-    "prompt_below_version": "1.0.35",
+    "latest_version": "1.0.38",
+    "prompt_below_version": "1.0.38",
     "force_below_version": "1.0.30",
     "url": "https://play.google.com/store/apps/details?id=com.duoplus.app",
     "notes": {
       "en": [
-        "1. Refreshed interface with refined visual polish and smoother interactions.",
-        "2. Added tablet split-screen support and fixed known issues for better stability."
+        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
+        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
+        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 全新界面升级，优化整体视觉与交互体验，操作更流畅顺手。",
-        "2. 新增平板大屏适配，并修复部分已知问题，提升整体稳定性。"
+        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
+        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
+        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 全新介面升級，最佳化整體視覺與互動體驗，操作更流暢順手。",
-        "2. 新增平板大螢幕適配，並修復部分已知問題，提升整體穩定性。"
+        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
+        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
+        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
       ],
       "ru": [
-        "1. Обновлённый интерфейс с улучшенной визуальной проработкой и более плавным взаимодействием.",
-        "2. Добавлена поддержка разделённого экрана на планшетах и исправлены известные ошибки для повышения стабильности."
+        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
+        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
+        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
       ],
       "pt": [
-        "1. Interface renovada com visual mais refinado e interações mais fluidas.",
-        "2. Suporte a tela dividida em tablets e correção de problemas conhecidos para maior estabilidade."
+        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
+        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
+        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
       ],
       "vi": [
-        "1. Nâng cấp giao diện tinh tế hơn cùng trải nghiệm tương tác mượt mà và tự nhiên hơn.",
-        "2. Bổ sung hỗ trợ chia đôi màn hình cho máy tính bảng và sửa các lỗi đã biết để tăng độ ổn định."
+        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
+        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
+        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
       ]
     }
   },
   "android_apk": {
-    "latest_version": "1.0.35",
-    "prompt_below_version": "1.0.35",
+    "latest_version": "1.0.38",
+    "prompt_below_version": "1.0.38",
     "force_below_version": "1.0.30",
-    "url": "https://github.com/DuoPlusCloud/android/releases/latest",
+    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.38",
     "notes": {
       "en": [
-        "1. Refreshed interface with refined visual polish and smoother interactions.",
-        "2. Added tablet split-screen support and fixed known issues for better stability."
+        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
+        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
+        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 全新界面升级，优化整体视觉与交互体验，操作更流畅顺手。",
-        "2. 新增平板大屏适配，并修复部分已知问题，提升整体稳定性。"
+        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
+        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
+        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 全新介面升級，最佳化整體視覺與互動體驗，操作更流暢順手。",
-        "2. 新增平板大螢幕適配，並修復部分已知問題，提升整體穩定性。"
+        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
+        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
+        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
       ],
       "ru": [
-        "1. Обновлённый интерфейс с улучшенной визуальной проработкой и более плавным взаимодействием.",
-        "2. Добавлена поддержка разделённого экрана на планшетах и исправлены известные ошибки для повышения стабильности."
+        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
+        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
+        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
       ],
       "pt": [
-        "1. Interface renovada com visual mais refinado e interações mais fluidas.",
-        "2. Suporte a tela dividida em tablets e correção de problemas conhecidos para maior estabilidade."
+        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
+        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
+        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
       ],
       "vi": [
-        "1. Nâng cấp giao diện tinh tế hơn cùng trải nghiệm tương tác mượt mà và tự nhiên hơn.",
-        "2. Bổ sung hỗ trợ chia đôi màn hình cho máy tính bảng và sửa các lỗi đã biết để tăng độ ổn định."
+        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
+        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
+        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
       ]
     }
   }
