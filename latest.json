@@ -1,115 +1,115 @@
 {
   "ios": {
-    "latest_version": "1.0.38",
-    "prompt_below_version": "1.0.38",
+    "latest_version": "1.0.39",
+    "prompt_below_version": "1.0.39",
     "force_below_version": "1.0.30",
     "url": "https://apps.apple.com/app/id6761875502",
     "notes": {
       "en": [
-        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
-        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
-        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
+        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
+        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
+        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
-        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
-        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
+        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
+        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
+        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
-        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
-        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
+        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
+        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
+        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
       ],
       "ru": [
-        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
-        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
-        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
+        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
+        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
+        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
       ],
       "pt": [
-        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
-        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
-        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
+        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
+        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
+        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
       ],
       "vi": [
-        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
-        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
-        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
+        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
+        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
+        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
       ]
     }
   },
   "android_play": {
-    "latest_version": "1.0.38",
-    "prompt_below_version": "1.0.38",
+    "latest_version": "1.0.39",
+    "prompt_below_version": "1.0.39",
     "force_below_version": "1.0.30",
     "url": "https://play.google.com/store/apps/details?id=com.duoplus.app",
     "notes": {
       "en": [
-        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
-        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
-        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
+        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
+        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
+        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
-        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
-        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
+        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
+        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
+        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
-        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
-        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
+        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
+        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
+        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
       ],
       "ru": [
-        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
-        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
-        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
+        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
+        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
+        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
       ],
       "pt": [
-        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
-        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
-        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
+        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
+        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
+        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
       ],
       "vi": [
-        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
-        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
-        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
+        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
+        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
+        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
       ]
     }
   },
   "android_apk": {
-    "latest_version": "1.0.38",
-    "prompt_below_version": "1.0.38",
+    "latest_version": "1.0.39",
+    "prompt_below_version": "1.0.39",
     "force_below_version": "1.0.30",
-    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.38",
+    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.39",
     "notes": {
       "en": [
-        "1. Added Mobile Proxy support with package purchase, traffic management, Proxy Generator, and session duration settings for cloud phones.",
-        "2. Added Mobile Proxy and AI Credits cards with quick purchase options in Profile.",
-        "3. Improved cloud phone streaming stability, split-screen layout, and regional holiday themes, with known issues fixed."
+        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
+        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
+        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
       ],
       "zh-CN": [
-        "1. 新增移动代理功能，支持移动流量包购买、住宅/移动流量管理与代理生成器，以及云手机会话时长与地区配置。",
-        "2. 个人中心新增移动代理与 AI 积分资源卡片及快捷购买入口。",
-        "3. 优化云手机投屏解码稳定性、分屏布局与地区节日主题体验，修复已知问题。"
+        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
+        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
+        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
       ],
       "zh-TW": [
-        "1. 新增移動代理功能，支援移動流量方案購買、住宅/移動流量管理與代理產生器，以及雲手機工作階段時長與地區設定。",
-        "2. 個人中心新增移動代理與 AI 積分資源卡片及快速購買入口。",
-        "3. 最佳化雲手機串流解碼穩定性、分割畫面版面與地區節日主題體驗，修復已知問題。"
+        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
+        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
+        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
       ],
       "ru": [
-        "1. Добавлена поддержка мобильных прокси: покупка пакетов, управление трафиком, генератор прокси и настройка длительности сессии для облачных телефонов.",
-        "2. В Профиле добавлены карточки «Мобильный прокси» и «ИИ-кредиты» с быстрой покупкой.",
-        "3. Повышена стабильность трансляции облачных телефонов, улучшена работа разделённого экрана и праздничных тем, исправлены известные ошибки."
+        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
+        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
+        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
       ],
       "pt": [
-        "1. Adicionado suporte a Proxy Móvel com compra de pacotes, gestão de tráfego, Gerador de Proxy e configuração de duração de sessão nos celulares na nuvem.",
-        "2. Adicionados cartões de Proxy Móvel e Créditos de IA com compra rápida no Perfil.",
-        "3. Melhorias na estabilidade de streaming dos celulares na nuvem, no layout em tela dividida e nos temas festivos regionais, com correção de problemas conhecidos."
+        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
+        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
+        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
       ],
       "vi": [
-        "1. Bổ sung hỗ trợ Proxy di động gồm mua gói lưu lượng, quản lý lưu lượng, Trình tạo Proxy và thiết lập thời lượng phiên cho điện thoại đám mây.",
-        "2. Bổ sung thẻ Proxy di động và Tín dụng AI kèm tùy chọn mua nhanh trong Hồ sơ.",
-        "3. Cải thiện độ ổn định phát trực tiếp điện thoại đám mây, bố cục chia đôi màn hình và giao diện lễ hội theo khu vực, đồng thời sửa các lỗi đã biết."
+        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
+        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
+        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
       ]
     }
   }
