@@ -1,115 +1,79 @@
 {
   "ios": {
-    "latest_version": "1.0.39",
-    "prompt_below_version": "1.0.39",
+    "latest_version": "1.0.41",
+    "prompt_below_version": "1.0.41",
     "force_below_version": "1.0.30",
     "url": "https://apps.apple.com/app/id6761875502",
     "notes": {
       "en": [
-        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
-        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
-        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
+        "We fixed a few minor issues to make DuoPlus run more smoothly."
       ],
       "zh-CN": [
-        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
-        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
-        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
+        "修复了一些小问题，让 DuoPlus 用起来更流畅。"
       ],
       "zh-TW": [
-        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
-        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
-        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
+        "修正了一些小問題，讓 DuoPlus 用起來更順暢。"
       ],
       "ru": [
-        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
-        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
-        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
+        "Исправили несколько мелких ошибок, чтобы DuoPlus работал плавнее."
       ],
       "pt": [
-        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
-        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
-        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
+        "Corrigimos alguns pequenos problemas para que o DuoPlus funcione de forma mais fluida."
       ],
       "vi": [
-        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
-        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
-        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
+        "Chúng tôi đã sửa một số lỗi nhỏ để DuoPlus hoạt động mượt mà hơn."
       ]
     }
   },
   "android_play": {
-    "latest_version": "1.0.39",
-    "prompt_below_version": "1.0.39",
+    "latest_version": "1.0.41",
+    "prompt_below_version": "1.0.41",
     "force_below_version": "1.0.30",
     "url": "https://play.google.com/store/apps/details?id=com.duoplus.app",
     "notes": {
       "en": [
-        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
-        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
-        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
+        "We fixed a few minor issues to make DuoPlus run more smoothly."
       ],
       "zh-CN": [
-        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
-        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
-        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
+        "修复了一些小问题，让 DuoPlus 用起来更流畅。"
       ],
       "zh-TW": [
-        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
-        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
-        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
+        "修正了一些小問題，讓 DuoPlus 用起來更順暢。"
       ],
       "ru": [
-        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
-        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
-        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
+        "Исправили несколько мелких ошибок, чтобы DuoPlus работал плавнее."
       ],
       "pt": [
-        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
-        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
-        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
+        "Corrigimos alguns pequenos problemas para que o DuoPlus funcione de forma mais fluida."
       ],
       "vi": [
-        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
-        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
-        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
+        "Chúng tôi đã sửa một số lỗi nhỏ để DuoPlus hoạt động mượt mà hơn."
       ]
     }
   },
   "android_apk": {
-    "latest_version": "1.0.39",
-    "prompt_below_version": "1.0.39",
+    "latest_version": "1.0.41",
+    "prompt_below_version": "1.0.41",
     "force_below_version": "1.0.30",
-    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.39",
+    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.41",
     "notes": {
       "en": [
-        "1. Added DUO+ AI Agent: describe a task in chat and AI operates your cloud phones step by step, such as installing apps and reading the screen. Works with the DuoPlus model or your own OpenAI-compatible model.",
-        "2. AI Agent supports skills, connectors and memory, keeping chat history on your device with batch delete.",
-        "3. Improved keyboard handling in streaming and proxy settings in Edit Parameters, with known issues fixed."
+        "We fixed a few minor issues to make DuoPlus run more smoothly."
       ],
       "zh-CN": [
-        "1. 新增 DUO+ AI Agent：在对话中描述任务，AI 即可逐步操作云手机，完成安装应用、识别屏幕内容等操作；支持 DuoPlus 模型或自定义 OpenAI 兼容模型。",
-        "2. AI Agent 支持技能、连接器与记忆，聊天记录保存在本机并支持批量删除。",
-        "3. 优化云手机投屏时的键盘交互与编辑参数中的代理设置，修复已知问题。"
+        "修复了一些小问题，让 DuoPlus 用起来更流畅。"
       ],
       "zh-TW": [
-        "1. 新增 DUO+ AI Agent：在對話中描述任務，AI 即可逐步操作雲手機，完成安裝應用程式、辨識螢幕內容等操作；支援 DuoPlus 模型或自訂 OpenAI 相容模型。",
-        "2. AI Agent 支援技能、連接器與記憶，聊天記錄儲存在本機並支援批次刪除。",
-        "3. 最佳化雲手機串流時的鍵盤互動與編輯參數中的代理設定，修復已知問題。"
+        "修正了一些小問題，讓 DuoPlus 用起來更順暢。"
       ],
       "ru": [
-        "1. Новый DUO+ AI Agent: опишите задачу в чате, и ИИ пошагово управляет облачными телефонами — устанавливает приложения, считывает экран и т. д. Работает с моделью DuoPlus или вашей OpenAI-совместимой моделью.",
-        "2. AI Agent поддерживает навыки, коннекторы и память; история чатов хранится на устройстве, есть пакетное удаление.",
-        "3. Улучшены клавиатура при трансляции и прокси в «Изменить параметры», исправлены ошибки."
+        "Исправили несколько мелких ошибок, чтобы DuoPlus работал плавнее."
       ],
       "pt": [
-        "1. Novo DUO+ AI Agent: descreva uma tarefa no chat e a IA opera seus celulares na nuvem passo a passo, como instalar apps e ler a tela. Funciona com o modelo DuoPlus ou seu próprio modelo compatível com OpenAI.",
-        "2. O AI Agent oferece habilidades, conectores e memória, com histórico de conversas no dispositivo e exclusão em lote.",
-        "3. Melhorias no teclado durante o streaming e no proxy de Editar parâmetros, com correções."
+        "Corrigimos alguns pequenos problemas para que o DuoPlus funcione de forma mais fluida."
       ],
       "vi": [
-        "1. Bổ sung DUO+ AI Agent: mô tả tác vụ trong trò chuyện, AI sẽ thao tác điện thoại đám mây từng bước như cài ứng dụng và đọc màn hình. Hỗ trợ mô hình DuoPlus hoặc mô hình tương thích OpenAI của bạn.",
-        "2. AI Agent hỗ trợ kỹ năng, trình kết nối và bộ nhớ; lịch sử trò chuyện lưu trên thiết bị, có xóa hàng loạt.",
-        "3. Cải thiện bàn phím khi phát trực tiếp và cài đặt proxy trong Chỉnh sửa tham số, sửa các lỗi đã biết."
+        "Chúng tôi đã sửa một số lỗi nhỏ để DuoPlus hoạt động mượt mà hơn."
       ]
     }
   }
