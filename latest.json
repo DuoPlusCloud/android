@@ -52,28 +52,28 @@
     }
   },
   "android_apk": {
-    "latest_version": "1.0.41",
-    "prompt_below_version": "1.0.41",
+    "latest_version": "1.0.43",
+    "prompt_below_version": "1.0.43",
     "force_below_version": "1.0.30",
-    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.41",
+    "url": "https://dl.duoplus.net/DuoPlusCloud/android/releases/latest/download/app-release.apk?version=1.0.43",
     "notes": {
       "en": [
-        "We fixed a few minor issues to make DuoPlus run more smoothly."
+        "View your team’s used and total member slots, and expand the quota as needed from member management."
       ],
       "zh-CN": [
-        "修复了一些小问题，让 DuoPlus 用起来更流畅。"
+        "新增团队成员名额管理：可查看已用名额和总额度，并按需扩容。"
       ],
       "zh-TW": [
-        "修正了一些小問題，讓 DuoPlus 用起來更順暢。"
+        "新增團隊成員名額管理：可查看已用名額和總額度，並依需求擴充。"
       ],
       "ru": [
-        "Исправили несколько мелких ошибок, чтобы DuoPlus работал плавнее."
+        "В управлении участниками можно посмотреть число занятых и доступных мест в команде и при необходимости увеличить квоту."
       ],
       "pt": [
-        "Corrigimos alguns pequenos problemas para que o DuoPlus funcione de forma mais fluida."
+        "Veja as vagas usadas e o total de membros da equipe e amplie a cota conforme necessário na página de gerenciamento de membros."
       ],
       "vi": [
-        "Chúng tôi đã sửa một số lỗi nhỏ để DuoPlus hoạt động mượt mà hơn."
+        "Xem số chỗ thành viên đã dùng và tổng số chỗ của nhóm, đồng thời mở rộng hạn mức khi cần trong trang quản lý thành viên."
       ]
     }
   }
